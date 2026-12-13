@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <title>Password Generator</title>
+   <link rel="icon" type="image/png" href="https://img.icons8.com/?size=100&id=10480&format=png&color=FFFF00">
+</head>
+<body class="body">
+    <div id="container">
+        <img src="https://img.icons8.com/?size=100&id=10480&format=png&color=FFFF00" alt="Password Icon">
+        <h1 id="title">Gerador de Senhas</h1>
+        <div id="password_container">
+            <span id="password"></span>
+            <button id="copy" type="button" aria-label="Copiar senha">
+                <i class="fa-solid fa-copy"></i>
+            </button>
+        </div>
+        <div id="password_items">
+            <div class="item">
+                <input id="size" name="size" type="number" min="1">
+                <label for="size">
+                    Quantidade de caracteres
+                </label>
+            </div>
+            <div class="item">
+                <input type="checkbox" name="include_uppercase" id="include_uppercase">
+                <label for="include_uppercase">
+                    Incluir letras maiúsculas
+                </label>
+            </div>
+            <div class="item">
+                <input type="checkbox" name="include_lowercase" id="include_lowercase">
+                <label for="include_lowercase">
+                    Incluir letras minúsculas
+                </label>
+            </div>
+            <div class="item">
+                <input type="checkbox" name="include_numbers" id="include_numbers">
+                <label for="include_numbers">
+                    Incluir números
+                </label>
+            </div>
+            <div class="item">
+                <input type="checkbox" name="include_special_character" id="include_special_character">
+                <label for="include_special_character">
+                    Incluir caracteres especiais
+                </label>
+            </div>
+        </div>
+        <button id="generate" type="button">
+            Gerar Senha
+        </button>
+    </div>
+    <script src="javascript/script.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</body>
+</html>
